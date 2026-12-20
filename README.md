@@ -45,6 +45,8 @@ LoRA fine-tuning with a leak probe, your own SFT loop with prompt masking, LoRA 
 | 12 | DPO from scratch | Preference pairs, β sweep, reward margin |
 | 13–14 | GRPO, verifiable rewards | Group sampling, reward curve, TRL comparison |
 
+Full plan: [PLAN.md](PLAN.md) · All lecture/paper links: [RESOURCES.md](RESOURCES.md)
+
 ## Core resources
 
 - 3Blue1Brown — neural networks + transformers chapters
